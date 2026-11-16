@@ -7,6 +7,7 @@
 # Raider::Rb::VERSION is this gem's release number and is unrelated to
 # PackageConfig::PACKAGE_VERSION, which is upstream's PACKAGE_VERSION and is
 # what the About dialog and `--version` report.
+
 require_relative "rb/version"
 
 module Raider
